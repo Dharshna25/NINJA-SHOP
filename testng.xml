@@ -1,0 +1,14 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="NinjaShopSuite">
+    <test name="AllTests">
+
+        <classes>
+            <class name="Test.LoginTest"/>
+            <class name="Test.ProductTest"/>
+            <class name="Test.CartTest"/>
+            <class name="Test.CheckoutTest"/>
+        </classes>
+
+    </test>
+
+</suite>
